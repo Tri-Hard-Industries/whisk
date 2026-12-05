@@ -38,4 +38,4 @@ jobs:
         run: |
           git status --short
           git diff --stat
-          sqlite3 inflation/inflation.db "SELECT * FROM cpi_base ORDER BY Date DESC LIMIT 5;"
+          sqlite3 data/inflation/inflation.db "SELECT * FROM cpi_base ORDER BY Date DESC LIMIT 5;"
